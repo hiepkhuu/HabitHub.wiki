@@ -17,9 +17,9 @@
 * `GET /api/habits/users/:id` => returns a list of task for the user
 
 ### Rewards
-* `POST /api/achievements` => add an reward
-* `GET /api/achievements/:id` => returns a specific award
-* `PATCH /api/achievements/:id` => update a specific award
-* `DELETE /api/achievements/:id` => delete a specific award
-* `GET /api/achievements/users/:id` => returns a list of rewards for the user
+* `POST /api/rewards` => add an reward
+* `GET /api/rewards/:id` => returns a specific award
+* `PATCH /api/rewards/:id` => update a specific award
+* `DELETE /api/rewards/:id` => delete a specific award
+* `GET /api/rewards/users/:id` => returns a list of rewards for the user
 
