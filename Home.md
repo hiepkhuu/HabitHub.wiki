@@ -3,4 +3,4 @@ HabitHub is a minimalistic application aimed to help you log your goals and visu
 # [MVP Feature List](https://github.com/hiepkhuu/HabitHub/wiki/MVP-List)
 # [User's Stories](https://github.com/hiepkhuu/HabitHub/wiki/User's-Story)
 # [Backend Routes](https://github.com/hiepkhuu/HabitHub/wiki/Backend-Routes)
-# [Database Schema] ()
+# [Database Schema](https://github.com/hiepkhuu/HabitHub/wiki/Database-Schema)
