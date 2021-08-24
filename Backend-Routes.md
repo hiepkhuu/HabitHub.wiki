@@ -9,14 +9,14 @@
 * `GET /api/users/:id` => returns single user
 * `PATCH /api/users/:id` => update user
 
-### tasks
+### `tasks`
 * `POST /api/habits` => add a task
 * `GET /api/habits/:id` => returns one task
 * `PATCH /api/habits/:id` => updates one task
 * `DELETE /api/habits/:id` => deletes one task
 * `GET /api/habits/users/:id` => returns a list of task for the user
 
-### Rewards
+### `Rewards`
 * `POST /api/rewards` => add an reward
 * `GET /api/rewards/:id` => returns a specific award
 * `PATCH /api/rewards/:id` => update a specific award
